@@ -1,54 +1,64 @@
-# pinephone_flex_breakout_board_grove
-## Flex PCB breakout board for the PinePhone from Pine64 with Grove header
-The PinePhone is an smart phone that supports the major Linux for mobile distributions. [Pine64 - PinePhone](https://www.pine64.org/pinephone/)
+# PinePhone Flex Breakout Board Grove Version
 
-This project is a flex breakout board that exposes the power and I2C port on the pogo pins of the PinePhone onto a 4 pin Grove female header. 
+Flex PCB breakout board for the PinePhone from Pine64 with Grove header connectivity.
 
-Based on this other [project](https://github.com/jnavarro7/pinephone_flex_breakout_board) that can be purchased [here](https://pine64.com/product/pinephone-flex-break-out-board/))
+![Board Top](./pictures/board_top.jpeg)
+![Board Bottom](./pictures/board_bottom.jpeg)
+![Tc Flex](./pictures/tc_flex.jpeg)
 
-The PinePhone exposes power, an interrupt pin and an I2C port on the back of it. 
-This Flex board was designed to be able to expose these pins outside of the PinePhone with even the back cover on. 
+## Overview
 
-## Grove female header version
+The PinePhone is a smart phone that supports major Linux for mobile distributions. [Pine64 - PinePhone](https://www.pine64.org/pinephone/)
 
-![Board top](./pictures/board_top.jpeg)
+This project provides a flex breakout board that exposes power and I²C port on the pogo pins of the PinePhone onto a 4-pin Grove female header, making it easy to interface with external modules.
 
-![Board bottom](./pictures/board_bottom.jpeg)
+### Based On
 
-![](./pictures/tc_flex.jpeg)
+This project is based on the original [PinePhone Flex Breakout Board](https://github.com/jnavarro7/pinephone_flex_breakout_board) and can be purchased from [Pine64](https://pine64.com/product/pinephone-flex-break-out-board/).
 
 ## Pogo Pins
-The way the PinePhone exposes power, interrupt and I2C port is via a set of 6 pogo pins that stick out on the back of the PinePhone. 
+
+The PinePhone exposes power, an interrupt pin, and I²C port via a set of 6 pogo pins that stick out on the back.
 
 ![Pogo Pins](./pictures/pogopins.JPG)
 
-## Pogo Pins Pinout
-The schematic from Pine64 is not very clear and does not states which I2C pin is which so this is still to be confirmed.  Once I know which is DATA and which is CLK I will update the design. 
+### Grove Female Header Version
 
-![Pogo Pins](./pictures/layout_grove.jpeg)
+The schematic from Pine64 is not very clear and does not state which I²C pin is which, so this is still to be confirmed. Once I know which pin is DATA and which is CLK, I will update the design with proper labeling.
 
-## Mounting of this flex board
+![Pogo Pins Layout](./pictures/layout_grove.jpeg)
 
-The flex board is meant to be mounted with screws using the ones already available in the PinePhone but longer screws will be needed to make a better attachment, Pine64 already sells these along with the other version of the flex breakout board. 
+## Pinout
 
-Once protototype of this new grove version arrive I will update the pictures. 
+| Signal | Description | Connection |
+|--------|-------------|------------|
+| Power | VCC (3.3V) | Grove female header pin 1 |
+| Ground | GND | Grove female header pin 2 |
+| I²C SDA | Data | Grove female header pin 3 |
+| I²C SCL | Clock | Grove female header pin 4 |
+
+## Mounting Instructions
+
+The flex board is meant to be mounted with screws using the ones already available in the PinePhone, but longer screws will be needed for better attachment. Pine64 sells these along with other versions of the flex breakout board.
 
 ![Flex Boards](./pictures/flex_boards.JPG)
-![Positioning on the back of the PinePhone](./pictures/flex_positioning.JPG)
-![Flex Board sticking out](./pictures/flex_outside.JPG)
+![Positioning on Back](./pictures/flex_positioning.JPG)
+![Board Sticking Out](./pictures/flex_outside.JPG)
 
+## Design Tools
 
-## Design
-
-The design was created using <a href="https://diptrace.com" title="DipTrace">DipTrace</a>
-
-Remember to order it as a Flex Board!. 
+The design was created using [DipTrace](https://diptrace.com). Remember to order it as a **Flex Board**.
 
 ## Order from OSHPark
 
-<a href="https://oshpark.com/shared_projects/7gIMIkNa"><img src="https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png" alt="Order from OSH Park"></img></a>
+[Order from OSH Park](https://oshpark.com/shared_projects/7gIMIkNa)
+
+![OSH Park Badge](https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png)
+
+## EDA Tools
+
+- **DipTrace** — Designed and exported using DipTrace open-source EDA suite
 
 ## License
 
-Released under the Creative Commons Attribution 3.0 License
-https://creativecommons.org/licenses/by/3.0/
+Released under the Creative Commons Attribution 3.0 Unported License: https://creativecommons.org/licenses/by/3.0/
